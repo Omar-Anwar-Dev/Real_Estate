@@ -1,52 +1,228 @@
-# Garo Estate Website
+# 🏠 Real Estate Platform
 
-## Description
+<div align="center">
 
-Garo Estate is a comprehensive real estate platform that allows users to explore, filter,
-and inquire about properties. The website features intuitive navigation and essential tools 
-for property management, making it easy for users to browse listings, manage accounts, 
-and communicate with property owners.
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
-## Features
-User Management:
+**A comprehensive real estate platform built with ASP.NET Core, featuring a RESTful API and MVC frontend.**
 
-1. Login & Sign-Up Pages: Secure user authentication and account creation.
-   
-2. User Profiles: Each user can upload a photo and maintain details such as name, title, email, phone, address, state, and personal info.
+[Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [API Documentation](#-api-documentation) • [Project Structure](#-project-structure)
 
-Properties Management:
+</div>
 
-1. Filter Options: Users can filter properties based on criteria like price, location, property type, bedrooms, and bathrooms.
+---
 
-2. Sort Options & Pagination: Sort properties by various factors and navigate through results with pagination.
+## ✨ Features
 
-3. Property Details: Each property page includes information such as price, location, area, type, bedrooms, bathrooms, city, description, amenities, and contact details for the owner.
-   
-Messages:
+### 🔐 User Management
+- **Secure Authentication** - Login & registration with password hashing
+- **User Profiles** - Profile photos, contact details, and personal information
+- **Favorites** - Save and manage favorite properties
 
-1. Users can send and receive inquiries about specific properties, with a dedicated messaging feature for each property owned.
+### 🏡 Property Management
+- **Advanced Filtering** - Filter by price, location, bedrooms, bathrooms, and amenities
+- **Property Details** - Comprehensive listing information including images, descriptions, and amenities
+- **Sorting & Pagination** - Sort by date, price, and more with paginated results
 
-APIs:
+### 💬 Communication
+- **Inquiry System** - Send and receive messages about properties
+- **Property Owner Contact** - Direct communication with property owners
 
-1. APIs available for user, city, favorite, inquiry, and property management, ensuring smooth data interaction across the platform.
+### 🛠️ RESTful API
+- Full CRUD operations for Users, Properties, Cities, Favorites, and Inquiries
+- Proper HTTP status codes (200, 401, 404, 500)
+- Filter and search endpoints
 
-| Icon                                                                                                                                 | Tech   |
-| ------------------------------------------------------------------------------------------------------------------------------------ | ------ |
-| <img height="50" src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*_NVBTVdmjt3Qvq3CZOySXg.png">	        | c#  |
-| <img height="50" src="https://www.simplilearn.com/ice9/free_resources_article_thumb/ASP.NETCoreMVC.PNG">	        | ASP.NETCoreMVC  |
-| <img height="50" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtt-r3MspPioBWJpHYnmXSqyX6flxJb-i52XQ2spmsZ8l3SWSplIcrYqu05seF1z0u0Dhxs56kNNR9WxcpGTNf9-M2WEBRsrpVV7vLovoWRlIwFOyi_5RUweyTmxMaAg6aEzvSoxKkKTPm/s1600/ASP.NET-Web-API-Logo.png">	        | ASP.NET Web API  |
-| <img height="50" src="https://techbagfrontend.s3-ap-south-1.amazonaws.com/logos/wQJX4a6NTjNPqGNbc4mTuN.png">	        | Entity Framework Core |
-| <img height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPRYBz_mzBmDydueAnmTcZZBzM8JPPMXDCA&s"> | SQL Server    |
-| <img height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsubI1xnS2EsbFC7IKOtHXy3o2yp5zNGHX8-mLk-0nVw&s">	        | HTML  |
-| <img height="50" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1200px-CSS3_logo_and_wordmark.svg.png">	        | CSS  |
-| <img height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7uwLyomLuj-z2wdukzRfaViu2o_urpD0h8eOGOdtcLQ&s">	        | JavaScript  |
-| <img height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvudtN4NwY9uzAFdm7HS3t6KXE0Uw1rvFciuANFQkAQ&s">	        | AJAX  |
-| <img height="50" src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Visual_Studio_Icon_2022.svg">        | Visual Studio |
-| <img height="50" src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png">       | Git    |
-| <img height="50" src="https://user-images.githubusercontent.com/25181517/192108374-8da61ba1-99ec-41d7-80b8-fb2f7c0a4948.png">        | GitHub |
+---
 
-## Authors
+## 🔧 Tech Stack
 
-- [Omar Anwar](https://github.com/OmarAnwar-CS)
-- [Anas Alamir](https://github.com/AnasAlamir)
-- [Ayman Ashraf](https://github.com/Mo3gz)
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" />
+<br>C#
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt=".NET" />
+<br>.NET 10
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" height="48" alt="SQL Server" />
+<br>SQL Server
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+<br>HTML5
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+<br>CSS3
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+<br>JavaScript
+</td>
+</tr>
+</table>
+
+| Layer | Technology |
+|-------|------------|
+| **Backend API** | ASP.NET Core Web API |
+| **Frontend** | ASP.NET Core MVC + Razor Pages |
+| **ORM** | Entity Framework Core |
+| **Database** | Microsoft SQL Server |
+| **Authentication** | ASP.NET Core Identity |
+| **API Client** | HttpClient with DI |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [SQL Server](https://www.microsoft.com/sql-server) (or SQL Server Express)
+- [Visual Studio 2022](https://visualstudio.microsoft.com/) or VS Code
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Omar-Anwar-Dev/Real_Estate.git
+   cd Real_Estate
+   ```
+
+2. **Update connection strings** in:
+   - `DataAccess/DataContext/AppDbContext.cs`
+   - `MVC_Project/appsettings.json`
+
+3. **Apply database migrations**
+   ```bash
+   dotnet ef database update --project DataAccess
+   ```
+
+4. **Run the API project**
+   ```bash
+   dotnet run --project Project_API/API_Project.csproj
+   ```
+   API will be available at: `http://localhost:5298`
+
+5. **Run the MVC project** (in a separate terminal)
+   ```bash
+   dotnet run --project MVC_Project/MVC_Project.csproj
+   ```
+   Website will be available at: `http://localhost:5106`
+
+---
+
+## 📚 API Documentation
+
+Once the API is running, access Swagger UI at: `http://localhost:5298/swagger`
+
+### Available Endpoints
+
+| Controller | Endpoint | Method | Description |
+|------------|----------|--------|-------------|
+| **City** | `/api/City` | GET | Get all cities |
+| **City** | `/api/City/{id}` | GET | Get city by ID |
+| **Property** | `/api/Property` | GET | Get all properties |
+| **Property** | `/api/Property/{id}` | GET | Get property by ID |
+| **Property** | `/api/Property/GetPropertiesWithFilter` | GET | Filter properties |
+| **User** | `/api/User/{id}` | GET | Get user by ID |
+| **User** | `/api/User/authenticate` | POST | Authenticate user |
+| **Inquiry** | `/api/Inquiry` | GET/POST | Manage inquiries |
+| **Favorite** | `/api/Favorite/user/{userId}/property/{propertyId}` | POST/DELETE | Manage favorites |
+
+---
+
+## 📁 Project Structure
+
+```
+Real_Estate/
+├── 📂 DataAccess/          # Data access layer
+│   ├── DataContext/        # DbContext and configurations
+│   ├── Entities/           # Entity models
+│   └── Repositories/       # Repository implementations
+│
+├── 📂 Services/            # Business logic layer
+│   ├── Contracts/          # Service interfaces
+│   ├── Services/           # Service implementations
+│   └── Mapping/            # AutoMapper profiles
+│
+├── 📂 Project_API/         # Web API project
+│   └── Controllers/        # API controllers
+│
+├── 📂 MVC_Project/         # MVC frontend project
+│   ├── Controllers/        # MVC controllers
+│   ├── Views/              # Razor views
+│   ├── API_Services/       # API client services
+│   └── wwwroot/            # Static files
+│
+└── 📄 Real_Estate_V4.sln   # Solution file
+```
+
+---
+
+## 🏗️ Architecture
+
+The application follows a **Clean Architecture** pattern with separation of concerns:
+
+```
+┌─────────────────────────────────────────────────────────┐
+│                    Presentation Layer                    │
+│         (MVC_Project + Project_API)                      │
+├─────────────────────────────────────────────────────────┤
+│                    Business Layer                        │
+│                     (Services)                           │
+├─────────────────────────────────────────────────────────┤
+│                   Data Access Layer                      │
+│                    (DataAccess)                          │
+├─────────────────────────────────────────────────────────┤
+│                      Database                            │
+│                   (SQL Server)                           │
+└─────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 👥 Authors
+
+<table>
+<tr>
+<td align="center">
+<a href="https://github.com/Omar-Anwar-Dev">
+<img src="https://github.com/Omar-Anwar-Dev.png" width="100px;" alt="Omar Anwar"/><br />
+<sub><b>Omar Anwar</b></sub>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/AnasAlamir">
+<img src="https://github.com/AnasAlamir.png" width="100px;" alt="Anas Alamir"/><br />
+<sub><b>Anas Alamir</b></sub>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/Mo3gz">
+<img src="https://github.com/Mo3gz.png" width="100px;" alt="Ayman Ashraf"/><br />
+<sub><b>Ayman Ashraf</b></sub>
+</a>
+</td>
+</tr>
+</table>
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+
+⭐ **Star this repository if you find it helpful!** ⭐
+
+</div>
